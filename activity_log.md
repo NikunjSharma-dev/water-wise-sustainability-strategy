@@ -6,3 +6,4 @@
 - `2025-02-04 19:24:43 +0530` — improve error messages
 - `2025-02-04 20:25:56 +0530` — update todo checklist
 - `2025-02-04 20:45:54 +0530` — clean up formatting
+- `2025-02-04 21:12:08 +0530` — adjust logging output
