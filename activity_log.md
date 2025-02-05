@@ -8,3 +8,4 @@
 - `2025-02-04 20:45:54 +0530` — clean up formatting
 - `2025-02-04 21:12:08 +0530` — adjust logging output
 - `2025-02-05 11:35:01 +0530` — fix edge case
+- `2025-02-05 12:38:11 +0530` — fix off-by-one bug
