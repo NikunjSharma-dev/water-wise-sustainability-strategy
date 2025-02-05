@@ -11,3 +11,4 @@
 - `2025-02-05 12:38:11 +0530` — fix off-by-one bug
 - `2025-02-05 13:25:46 +0530` — tighten validation checks
 - `2025-02-05 15:06:43 +0530` — add benchmark notes
+- `2025-02-05 16:30:39 +0530` — update notes
