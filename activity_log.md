@@ -9,3 +9,4 @@
 - `2025-02-04 21:12:08 +0530` — adjust logging output
 - `2025-02-05 11:35:01 +0530` — fix edge case
 - `2025-02-05 12:38:11 +0530` — fix off-by-one bug
+- `2025-02-05 13:25:46 +0530` — tighten validation checks
