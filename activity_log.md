@@ -23,3 +23,4 @@
 - `2025-03-07 10:55:32 +0530` — update notes
 - `2025-03-07 12:03:56 +0530` — refactor helper logic
 - `2025-03-07 13:25:25 +0530` — clean up hostel audit summary
+- `2025-03-07 14:52:36 +0530` — simplify config handling
