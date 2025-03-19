@@ -29,3 +29,4 @@
 - `2025-03-19 15:10:36 +0530` — fix off-by-one bug
 - `2025-03-19 15:58:31 +0530` — simplify config handling
 - `2025-03-19 17:22:57 +0530` — tighten validation checks
+- `2025-03-19 18:23:29 +0530` — update notes
