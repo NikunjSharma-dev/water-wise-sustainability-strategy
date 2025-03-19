@@ -27,3 +27,4 @@
 - `2025-03-18 17:02:27 +0530` — update 5.5 mld demand breakdown
 - `2025-03-18 18:24:23 +0530` — simplify config handling
 - `2025-03-19 15:10:36 +0530` — fix off-by-one bug
+- `2025-03-19 15:58:31 +0530` — simplify config handling
